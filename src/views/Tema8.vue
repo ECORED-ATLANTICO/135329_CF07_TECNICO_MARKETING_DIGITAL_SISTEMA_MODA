@@ -162,7 +162,7 @@
             .col-lg-12
               p.mb-0 La coordinación entre canales también es fundamental. El cliente necesita encontrar información consistente durante sus consultas y compras.
 
-    p.mb-5 Para profundizar en la experiencia del consumidor, se invita a consultar el pódcast Del descubrimiento a la compra, que aborda la coordinación entre canales físicos y digitales y la importancia de ofrecer información y atención coherentes durante el recorrido de compra.
+    p.mb-5 Para profundizar en la experiencia del consumidor, se invita a consultar el pódcast "Del descubrimiento a la compra", que aborda la coordinación entre canales físicos y digitales y la importancia de ofrecer información y atención coherentes durante el recorrido de compra.
 
 
     .row.mb-lg-5.mb-4.justify-content-center
@@ -174,7 +174,7 @@
                 img(src="@/assets/curso/tema4/img11.png", data-aos="fade-right", alt="").w-md-75.mx-md-auto
             .col-lg-6.order-1.order-md-1.order-lg-2.p-4.p-lg-4
               h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
+              p(data-aos="fade-left").mb-4 Lo invitamos a consultar el siguiente pódcast: 
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Del descubrimiento a la compra"
                 tiempo

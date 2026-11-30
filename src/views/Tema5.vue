@@ -144,7 +144,7 @@
           .row(numero="B" titulo="Delimitar el contexto")
             .col-md-12
               p.mb-2 Establecer el público objetivo, el territorio geográfico, la categoría de producto y el periodo de observación. Esta delimitación permite enfocar la investigación y obtener información pertinente para el contexto analizado.
-              p.mb-0 #[b Ejemplo:] Jóvenes y adultos que utilizan la bicicleta como medio de transporte urbano en Bucaramanga durante el último año.
+              p.mb-0 #[b Ejemplo:] jóvenes y adultos que utilizan la bicicleta como medio de transporte urbano en Bucaramanga durante el último año.
 
           .row(numero="C" titulo="Seleccionar fuentes")
             .col-md-12

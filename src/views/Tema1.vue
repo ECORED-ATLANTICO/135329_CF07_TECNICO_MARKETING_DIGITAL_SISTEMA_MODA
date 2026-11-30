@@ -248,7 +248,7 @@
                     p.mb-0 #[b Esquema secundario:] surge de la combinación de los tonos primarios para obtener verde, violeta y naranja.
                   li.mb-1.d-flex
                     i.fas.fa-circle.fa-xs.mt-2(style="max-width:50px")
-                    p.mb-0 #[b Esquema triada terciario:] surge de una de dos combinaciones: naranja rojizo, verde amarillento y violeta azulado; o verde azulado, naranja amarillento y violeta rojizo. Todos los colores se encuentran equidistantes entre sí en el círculo cromático.
+                    p.mb-0 #[b Esquema tríada terciario:] surge de una de dos combinaciones: naranja rojizo, verde amarillento y violeta azulado; o verde azulado, naranja amarillento y violeta rojizo. Todos los colores se encuentran equidistantes entre sí en el círculo cromático.
                   li.mb-1.d-flex
                     i.fas.fa-circle.fa-xs.mt-2(style="max-width:50px")
                     p.mb-0 #[b Esquema de tétradas:] está formado por dos pares de colores complementarios, para obtener una combinación de cuatro colores. Con esta combinación se logran resultados muy llamativos.

@@ -196,7 +196,7 @@
     .container
       .row.justify-content-center.align-items-center.mb-5
         .col-lg-12.bg-color-06.p-4.br-15
-          p.mb-0 Para complementar los conocimientos sobre cultura de moda, se invita a consultar el pódcast La moda comunica identidad, que explora las relaciones entre vestuario, cultura y expresión personal, y su importancia para representar la diversidad en la comunicación de una marca.
+          p.mb-0 Para complementar los conocimientos sobre cultura de moda, se invita a consultar el pódcast "La moda comunica identidad", que explora las relaciones entre vestuario, cultura y expresión personal, y su importancia para representar la diversidad en la comunicación de una marca.
     
     .row.mb-lg-5.mb-4.justify-content-center
       .col-lg-7.col-md-12.mb-4.mb-lg-0.order-1.order-lg-1
@@ -207,7 +207,7 @@
                 img(src="@/assets/curso/tema4/img11.png", data-aos="fade-right").w-md-75.mx-md-auto
             .col-lg-6.order-1.order-md-1.order-lg-2.p-4.p-lg-4
               h4 ¿Sabías que?
-              p(data-aos="fade-left").mb-4 Lo invitamos a escuchar el siguiente Pódcast: 
+              p(data-aos="fade-left").mb-4 Lo invitamos a consultar el siguiente pódcast: 
               TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="La moda comunica identidad"
                 tiempo

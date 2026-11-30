@@ -345,7 +345,7 @@ export default {
   referencias: [
     {
       referencia:
-        'Albrecht, M. G., Green, M., & Hoffman, L. (2023). Principles of marketing. OpenStax.',
+        'Albrecht, M. G., Green, M., & Hoffman, L. (2023). <em>Principles of marketing</em>. OpenStax.',
       link: 'https://openstax.org/books/principles-marketing/pages/1-unit-introduction',
     },
     {
@@ -355,12 +355,12 @@ export default {
     },
     {
       referencia:
-        'Fédération de la Haute Couture et de la Mode. (2025, 7 de julio). Charles Frederick Worth at the Petit Palais.',
+        'Fédération de la <em>Haute Couture</em> et de la Mode. (2025, 7 de julio). <em>Charles Frederick Worth at the Petit Palais</em>.',
       link: 'https://www.fhcm.paris/en/news/charles-frederick-worth-at-the-petit-palais',
     },
     {
       referencia:
-        'Inexmoda. (2025, 2 de julio). Global fashion drivers Colombia: Entorno económico, consumo e innovación tecnológica en las empresas del sector.',
+        'Inexmoda. (2025, 2 de julio). <em>Global fashion drivers</em> Colombia: Entorno económico, consumo e innovación tecnológica en las empresas del sector.',
       link: 'https://inexmoda.org.co/wp-content/uploads/2025/07/20250603-GFD-Colomia-tripa.pdf',
     },
     {
@@ -370,32 +370,32 @@ export default {
     },
     {
       referencia:
-        'Mears, P. (2023, 1 de enero). The CFDA 1962–2012. Council of Fashion Designers of America.',
+        'Mears, P. (2023, 1 de enero). <em>The CFDA 1962–2012</em>. <em>Council of Fashion Designers of America</em>.',
       link: 'https://cfda.com/news/the-cfda-1962-2012/',
     },
     {
       referencia:
-        'Metropolitan Museum of Art. (2024). Sleeping beauties: Reawakening fashion.',
+        '<em>Metropolitan Museum of Art</em>. (2024). <em>Sleeping beauties: Reawakening fashion</em>.',
       link: 'https://www.metmuseum.org/es/exhibitions/sleeping-beauties-reawakening-fashion',
     },
     {
       referencia:
-        'Posner, H. (s. f.). Exercises to accompany Marketing Fashion, 3rd edition [Cuaderno de ejercicios complementarios]. Laurence King Publishing.',
+        'Posner, H. (s. f.). <em>Exercises to accompany Marketing Fashion, 3rd edition</em> [Cuaderno de ejercicios complementarios]. <em>Laurence King Publishing</em>.',
       link: 'https://hachette-extras.s3.eu-west-2.amazonaws.com/prod/44545553858754/download/Marketing-Fashion-3rd-ed-exercises-final1.pdf',
     },
     {
       referencia:
-        'Programa de las Naciones Unidas para el Medio Ambiente. (2025). International Day of Zero Waste 2025.',
+        'Programa de las Naciones Unidas para el Medio Ambiente. (2025). <em>International Day of Zero Waste 2025</em>.',
       link: 'https://wedocs.unep.org/handle/20.500.11822/42819',
     },
     {
       referencia:
-        'Programa de las Naciones Unidas para el Medio Ambiente & Convención Marco de las Naciones Unidas sobre el Cambio Climático. (2023). The sustainable fashion communication playbook: Shifting the narrative [El manual de comunicación de moda sostenible: Cambiando la narrativa].',
+        'Programa de las Naciones Unidas para el Medio Ambiente & Convención Marco de las Naciones Unidas sobre el Cambio Climático. (2023). <em>The sustainable fashion communication playbook: Shifting the narrative</em> [El manual de comunicación de moda sostenible: Cambiando la narrativa].',
       link: 'https://wedocs.unep.org/handle/20.500.11822/42819',
     },
     {
       referencia:
-        'Victoria and Albert Museum. (2024, 17 de abril). Photographing masculinities: Gender, identity and the gaze.',
+        'Victoria and Albert Museum. (2024, 17 de abril). <em>Photographing masculinities: Gender, identity and the gaze</em>.',
       link: 'https://www.vam.ac.uk/articles/photographing-masculinities',
     },
   ],
@@ -420,13 +420,55 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Nicolas Cruz',
-          cargo: 'Experto temático',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Rafael Neftalí Lizcano Reyes',
+          cargo: 'Asesor metodológico y pedagógico',
+          centro:
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
+        },
+        {
+          nombre: 'María Camila Álvarez Trujillo',
+          cargo: 'Contratista diseño curricular',
+          centro:
+            'Centro de Formación en Diseño, Confección y Moda - Regional Antioquia',
+        },
+        {
+          nombre: 'Liliana María Ceballos',
+          cargo: 'Contratista diseño curricular',
+          centro:
+            'Centro de Formación en Diseño, Confección y Moda - Regional Antioquia',
+        },
+        {
+          nombre: 'Lady Johana Velásquez Hernández',
+          cargo: 'Contratista diseño curricular',
+          centro:
+            'Centro de Formación en Diseño, Confección y Moda - Regional Antioquia',
+        },
+        {
+          nombre: 'Paola Angélica Castro Salazar',
+          cargo: 'Contratista diseño curricular',
+          centro:
+            'Centro de Formación en Diseño, Confección y Moda - Regional Antioquia',
+        },
+        {
+          nombre: 'Cristian Metaute Medina',
+          cargo: 'Diseñador instruccional',
+          centro:
+            'Centro para la Industria de la Comunicación Gráfica del SENA - Regional Distrito Capital',
+        },
+        {
+          nombre: 'Andrés Felipe Velandia Espitia',
+          cargo: 'Revisor metodológico y pedagógico',
+          centro: 'Centro de Diseño y Metrología - Regional Distrito Capital',
+        },
+        {
+          nombre: 'Sandra Patricia Hoyos Sepúlveda',
+          cargo: 'Revisión y corrección de estilo',
+          centro:
+            'Centro para la Industria de la Comunicación Gráfica del SENA - Regional Distrito Capital',
         },
         {
           nombre: 'María Fernanda Morales Angulo',
-          cargo: 'Evaluadora instruccional',
+          cargo: 'Evaluador instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -435,8 +477,8 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Carmen Alicia Martínez Torres',
-          cargo: 'Diseñadora de contenidos digitales',
+          nombre: 'Andrés Felipe Herrera Roldan',
+          cargo: 'Diseñador de contenidos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
@@ -470,13 +512,13 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Luis Gabriel Urueta',
-          cargo: 'Validador y vinculador de recursos educativos digitales',
+          nombre: 'Laura Daniela Burgos Rueda',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Laura Daniela Burgos Rueda',
-          cargo: 'Validadora y vinculadora de recursos educativos digitales',
+          nombre: 'Luis Gabriel Urueta',
+          cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
